@@ -61,4 +61,4 @@ date: 2025-08-21
 
 ## 個人履歷
 
-![](./img/WadeCV.jpg)
+![](./img/wade_resume.png)

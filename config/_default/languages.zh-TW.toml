@@ -18,7 +18,7 @@ title = "垃圾掩埋場"
 [params.author]
   name = "嘉緯(Wade)"
   image = "author2.JPG"
-  headline = "業餘理論物理愛好者"
+  headline = "元件模型工程師"
   bio = "SPICE 模型工程師|國立清華大學碩士|國立彰化師範大學學士"
   links = [
     { email = "mailto:wade870227@gmail.com" },
@@ -41,7 +41,7 @@ title = "垃圾掩埋場"
 #     { keybase = "https://keybase.io/username" },
 #     { kickstarter = "https://www.kickstarter.com/profile/username" },
 #     { lastfm = "https://lastfm.com/user/username" },
-#     { linkedin = "https://linkedin.com/in/username" },
+     { linkedin = "https://linkedin.com/in/chiaweiwei227" },
 #     { mastodon = "https://mastodon.instance/@username" },
 #     { medium = "https://medium.com/username" },
 #     { microsoft = "https://www.microsoft.com/" },

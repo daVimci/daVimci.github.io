@@ -61,4 +61,4 @@ Hello, my name is Wade, and I'm a SPICE modeling engineer at Powerchip Semicondu
 
 ## My CV
 
-![](./img/WadeCV.jpg)
+![](./img/wade_resume.png)

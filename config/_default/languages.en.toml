@@ -18,7 +18,7 @@ title = "Chia-Wei's note"
 [params.author]
   name = "Chia-Wei(Wade)"
   image = "author2.JPG"
-  headline = "Physics enthusiast with a little bit expertise"
+  headline = "SPICE Modeling Engineer"
   bio = "SPICE Engineer at PSMC Inc.| Master of Science in Physics at NTHU | B.S. in Physics at NCUE"
   links = [
     { email = "mailto:wade870227@gmail.com" },
@@ -41,7 +41,7 @@ title = "Chia-Wei's note"
 #     { keybase = "https://keybase.io/username" },
 #     { kickstarter = "https://www.kickstarter.com/profile/username" },
 #     { lastfm = "https://lastfm.com/user/username" },
-#     { linkedin = "https://linkedin.com/in/username" },
+     { linkedin = "https://linkedin.com/in/chiaweiwei227" },
 #     { mastodon = "https://mastodon.instance/@username" },
 #     { medium = "https://medium.com/username" },
 #     { microsoft = "https://www.microsoft.com/" },
